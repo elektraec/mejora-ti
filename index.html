@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAE 2 - Propuesta de Mejora TI</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- HEADER -->
+    <header class="bg-slate-900 text-white py-10">
+        <div class="max-w-6xl mx-auto px-6">
+            <p class="text-sm uppercase tracking-widest text-blue-300 font-bold mb-3">
+                Ingeniería de Software · Segundo Semestre
+            </p>
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">
+                PAE 2: Propuesta de Mejora TI
+            </h1>
+            <p class="text-slate-300 max-w-3xl leading-relaxed">
+                Guía práctica para identificar brechas tecnológicas, seleccionar una herramienta o práctica TI,
+                analizar seguridad básica, aspectos éticos, legales y viabilidad en el contexto ecuatoriano.
+            </p>
+        </div>
+    </header>
+
+    <!-- NAV -->
+    <nav class="sticky top-0 bg-white border-b border-slate-200 z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex flex-wrap gap-4 text-sm font-semibold">
+            <a href="#intro" class="text-slate-600 hover:text-blue-600">Inicio</a>
+            <a href="#sdlc" class="text-slate-600 hover:text-blue-600">SDLC</a>
+            <a href="#brechas" class="text-slate-600 hover:text-blue-600">Brechas</a>
+            <a href="#herramientas" class="text-slate-600 hover:text-blue-600">Herramientas TI</a>
+            <a href="#seguridad" class="text-slate-600 hover:text-blue-600">Seguridad CIA</a>
+            <a href="#etica" class="text-slate-600 hover:text-blue-600">Ética y legal</a>
+            <a href="#licencias" class="text-slate-600 hover:text-blue-600">Licencias</a>
+            <a href="#metricas" class="text-slate-600 hover:text-blue-600">Métricas</a>
+            <a href="#informe" class="text-slate-600 hover:text-blue-600">Informe</a>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto px-6 py-16">
+
+        <!-- INTRO -->
+        <section id="intro" class="mb-24 scroll-mt-20">
+            <div class="flex items-center gap-4 mb-8">
+                <span class="bg-blue-600 text-white font-bold px-3 py-1 rounded text-sm">00</span>
+                <h2 class="text-3xl font-bold">Propósito del PAE 2</h2>
+            </div>
+
+            <p class="text-slate-600 leading-relaxed mb-6">
+                En el PAE 2, el estudiante retoma el diagnóstico del PAE 1 para proponer una mejora concreta
+                al ecosistema de herramientas del proyecto de software analizado.
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                    <h3 class="font-bold text-blue-600 mb-3">
+                        <i class="fas fa-bullseye mr-2"></i> Objetivo
+                    </h3>
+                    <p class="text-sm text-slate-600">
+                        Proponer una herramienta o práctica TI que resuelva una brecha detectada,
+                        considerando seguridad, ética, legalidad y viabilidad.
+                    </p>
+                </div>
+
+                <div class="bg-blue-50 border border-blue-200 rounded-xl p-6">
+                    <h3 class="font-bold text-blue-700 mb-3">
+                        <i class="fas fa-question-circle mr-2"></i> Pregunta guía
+                    </h3>
+                    <p class="text-sm text-slate-700">
+                        ¿Qué mejora tecnológica puede resolver el problema identificado sin comprometer
+                        la seguridad, la privacidad ni el contexto real del proyecto?
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SDLC -->
+        <section id="sdlc" class="mb-24 scroll-mt-20">
+            <div class="flex items-center gap-4 mb-8">
+                <span class="bg-blue-600 text-white font-bold px-3 py-1 rounded text-sm">01</span>
+                <h2 class="text-3xl font-bold">El Ciclo de Vida del Software</h2>
+            </div>
+
+            <p class="text-slate-600 mb-4 leading-relaxed">
+                El software no es un producto estático, sino un proceso cíclico que evoluciona constantemente.
+                Cada fase del ciclo de vida requiere herramientas, prácticas y decisiones técnicas.
+            </p>
+
+            <p class="text-slate-600 mb-10 leading-relaxed">
+                Una brecha aparece cuando una fase del ciclo no cuenta con una herramienta adecuada,
+                lo que puede generar retrasos, errores, pérdida de información o baja calidad.
+            </p>
+
+            <div class="relative py-10">
+                <div class="absolute top-1/2 left-0 w-full h-1 bg-slate-100 -translate-y-1/2 hidden md:block"></div>
+
+                <div class="grid grid-cols-1 md:grid-cols-5 gap-6 relative">
+
+                    <div class="bg-white p-4 border border-slate-200 rounded-xl text-center shadow-sm">
+                        <div class="w-10 h-10 bg-slate-900 text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-sm">1</div>
+                        <h4 class="font-bold text-xs uppercase mb-2">Requerimientos</h4>
+                        <p class="text-[11px] text-slate-500 italic mb-2">Definición de necesidades</p>
+                        <p class="text-[11px] text-red-400">Brecha: requisitos ambiguos</p>
+                    </div>
+
+                    <div class="bg-white p-4 border border-slate-200 rounded-xl text-center shadow-sm">
+                        <div class="w-10 h-10 bg-slate-900 text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-sm">2</div>
+                        <h4 class="font-bold text-xs uppercase mb-2">Diseño</h4>
+                        <p class="text-[11px] text-slate-500 italic mb-2">Arquitectura y prototipos</p>
+                        <p class="text-[11px] text-red-400">Brecha: no hay diagramas</p>
+                    </div>
+
+                    <div class="bg-white p-4 border border-slate-200 rounded-xl text-center shadow-sm">
+                        <div class="w-10 h-10 bg-blue-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-sm">3</div>
+                        <h4 class="font-bold text-xs uppercase mb-2">Implementación</h4>
+                        <p class="text-[11px] text-slate-500 italic mb-2">Codificación activa</p>
+                        <p class="text-[11px] text-red-400">Brecha: no usar Git</p>
+                    </div>
+
+                    <div class="bg-white p-4 border border-emerald-500 rounded-xl text-center shadow-sm ring-2 ring-emerald-100">
+                        <div class="w-10 h-10 bg-emerald-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-sm">4</div>
+                        <h4 class="font-bold text-xs uppercase mb-2">Pruebas</h4>
+                        <p class="text-[11px] text-slate-500 italic mb-2">Detección de errores</p>
+                        <p class="text-[11px] text-red-400">Brecha: pruebas informales</p>
+                    </div>
+
+                    <div class="bg-blue-50 p-4 border border-blue-200 rounded-xl text-center shadow-sm">
+                        <div class="w-10 h-10 bg-blue-800 text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-sm">5</div>
+                        <h4 class="font-bold text-xs uppercase mb-2">Despliegue</h4>
+                        <p class="text-[11px] text-slate-500 italic mb-2">Producción</p>
+                        <p class="text-[11px] text-red-400">Brecha: solo funciona en una PC</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="mt-10 p-6 bg-blue-50 border border-blue-200 rounded-xl">
+                <h4 class="font-bold mb-3">Relación con el PAE 2</h4>
+                <p class="text-sm text-slate-600">
+                    Para el PAE 2, primero debes ubicar en qué fase ocurre la brecha principal.
+                    Luego eliges una herramienta o práctica TI que permita mejorar esa fase.
+                </p>
+            </div>
+        </section>
+
+        <!-- BRECHAS -->
+        <section id="brechas" class="mb-24 scroll-mt-20">
+            <div class="flex items-center gap-4 mb-8">
+                <span class="bg-blue-600 text-white font-bold px-3 py-1 rounded text-sm">02</span>
+                <h2 class="text-3xl font-bold">Cómo Identificar Brechas TI</h2>
+            </div>
+
+            <p class="text-slate-600 mb-8">
+                Una brecha TI es la diferencia entre cómo trabaja actualmente el equipo y cómo debería trabajar
+                para reducir errores, riesgos o pérdidas.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="p-6 bg-white border border-slate-200 rounded-xl">
+                    <h3 class="font-bold text-blue-600 mb-2">1. Observa el problema</h3>
+                    <p class="text-sm text-slate-600">
+                        Revisa incidentes, errores frecuentes o tareas que se hacen manualmente.
+                    </p>
+                </div>
+
+                <div class="p-6 bg-white border border-slate-200 rounded-xl">
+                    <h3 class="font-bold text-blue-600 mb-2">2. Ubica la fase</h3>
+                    <p class="text-sm text-slate-600">
+                        Determina si el problema ocurre en planificación, diseño, desarrollo, pruebas o despliegue.
+                    </p>
+                </div>
+
+                <div class="p-6 bg-white border border-slate-200 rounded-xl">
+                    <h3 class="font-bold text-blue-600 mb-2">3. Detecta lo que falta</h3>
+                    <p class="text-sm text-slate-600">
+                        Identifica la herramienta o práctica que no existe o está mal implementada.
+                    </p>
+                </div>
+            </div>
+
+            <div class="mt-8 bg-white border border-slate-200 rounded-xl overflow-hidden">
+                <table class="w-full text-sm">
+                    <thead class="bg-slate-900 text-white">
+                        <tr>
+                            <th class="p-4 text-left">Problema observado</th>
+                            <th class="p-4 text-left">Brecha</th>
+                            <th class="p-4 text-left">Mejora posible</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b">
+                            <td class="p-4">Se pierde código</td>
+                            <td class="p-4">No hay control de versiones</td>
+                            <td class="p-4">GitHub o GitLab</td>
+                        </tr>
+                        <tr class="border-b">
+                            <td class="p-4">El sistema falla sin detectarse</td>
+                            <td class="p-4">No hay pruebas</td>
+                            <td class="p-4">Testing manual o automatizado</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4">No se sabe instalar el sistema</td>
+                            <td class="p-4">No hay documentación</td>
+                            <td class="p-4">README, manual técnico o Docker</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- HERRAMIENTAS -->
+        <section id="herramientas" class="mb-24 scroll-mt-20">
+            <div class="flex items-center gap-4 mb-8">
+                <span class="bg-blue-600 text-white font-bold px-3 py-1 rounded text-sm">03</span>
+                <h2 class="text-3xl font-bold">Herramienta o Práctica TI</h2>
+            </div>
+
+            <p class="text-slate-600 mb-8">
+                La mejora propuesta puede ser una herramienta tecnológica o una práctica de trabajo.
+                Lo importante es que responda directamente a la brecha identificada.
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="p-6 bg-white border border-slate-200 rounded-xl">
+                    <h3 class="font-bold text-blue-600 mb-3">Herramienta TI</h3>
+                    <p class="text-sm text-slate-600 mb-3">
+                        Es una plataforma o aplicación que ayuda al desarrollo, gestión o mantenimiento del software.
+                    </p>
+                    <p class="text-sm text-slate-700">
+                        Ejemplos: GitHub, GitLab, Docker, Trello, Jira, Figma, Postman.
+                    </p>
+                </div>
+
+                <div class="p-6 bg-white border border-slate-200 rounded-xl">
+                    <h3 class="font-bold text-blue-600 mb-3">Práctica TI</h3>
+                    <p class="text-sm text-slate-600 mb-3">
+                        Es una forma organizada de trabajar para mejorar calidad, seguridad o productividad.
+                    </p>
+                    <p class="text-sm text-slate-700">
+                        Ejemplos: backups periódicos, revisión de código, documentación, pruebas semanales.
+                    </p>
+                </div>
+            </div>
+
+            <div class="mt-8 p-6 bg-slate-900 text-white rounded-xl">
+                <h3 class="font-bold text-emerald-400 mb-3">Criterios para elegir la mejora</h3>
+                <ul class="text-sm text-slate-300 list-disc pl-5 space-y-2">
+                    <li>Debe resolver una brecha real del proyecto.</li>
+                    <li>Debe ser compatible con las tecnologías actuales.</li>
+                    <li>Debe ser fácil de aprender para el equipo.</li>
+                    <li>Debe ser viable económicamente.</li>
+                    <li>Debe considerar seguridad, ética y legalidad.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- SEGURIDAD -->
+        <section id="seguridad" class="mb-24 scroll-mt-20">
+            <div class="flex items-center gap-4 mb-8">
+                <span class="bg-blue-600 text-white font-bold px-3 py-1 rounded text-sm">04</span>
+                <h2 class="text-3xl font-bold">Seguridad Básica: Modelo CIA</h2>
+            </div>
+
+            <p class="text-slate-600 mb-8">
+                En el PAE 2, la propuesta debe aplicar al menos dos principios del modelo CIA:
+                confidencialidad, integridad y disponibilidad.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="p-6 bg-white border border-slate-200 rounded-xl">
+                    <h3 class="font-bold text-blue-600 mb-3">Confidencialidad</h3>
+                    <p class="text-sm text-slate-600">
+                        Solo las personas autorizadas pueden acceder a la información.
+                    </p>
+                    <p class="text-xs text-slate-500 mt-3">
+                        Ejemplo: repositorio privado, permisos, contraseñas.
+                    </p>
+                </div>
+
+                <div class="p-6 bg-white border border-slate-200 rounded-xl">
+                    <h3 class="font-bold text-blue-600 mb-3">Integridad</h3>
+                    <p class="text-sm text-slate-600">
+                        La información no debe alterarse de forma incorrecta o accidental.
+                    </p>
+                    <p class="text-xs text-slate-500 mt-3">
+                        Ejemplo: commits, historial de cambios, validaciones.
+                    </p>
+                </div>
+
+                <div class="p-6 bg-white border border-slate-200 rounded-xl">
+                    <h3 class="font-bold text-blue-600 mb-3">Disponibilidad</h3>
+                    <p class="text-sm text-slate-600">
+                        El sistema o sus recursos deben estar accesibles cuando se necesiten.
+                    </p>
+                    <p class="text-xs text-slate-500 mt-3">
+                        Ejemplo: backups, nube, servidores estables.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ÉTICA -->
+        <section id="etica" class="mb-24 scroll-mt-20">
+            <div class="flex items-center gap-4 mb-8">
+                <span class="bg-blue-600 text-white font-bold px-3 py-1 rounded text-sm">05</span>
+                <h2 class="text-3xl font-bold">Análisis Ético y Legal</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="p-6 bg-white border border-slate-200 rounded-xl">
+                    <h3 class="font-bold text-blue-600 mb-3">Análisis ético</h3>
+                    <p class="text-sm text-slate-600 mb-3">
+                        Evalúa si la propuesta protege a los usuarios, evita daños y demuestra responsabilidad profesional.
+                    </p>
+                    <ul class="text-sm text-slate-600 list-disc pl-5 space-y-2">
+                        <li>¿Se protegen los datos personales?</li>
+                        <li>¿Se evita exponer información sensible?</li>
+                        <li>¿Hay trazabilidad de cambios?</li>
+                        <li>¿El equipo actúa de forma responsable?</li>
+                    </ul>
+                </div>
+
+                <div class="p-6 bg-white border border-slate-200 rounded-xl">
+                    <h3 class="font-bold text-blue-600 mb-3">Análisis legal</h3>
+                    <p class="text-sm text-slate-600 mb-3">
+                        Revisa si la herramienta puede usarse legalmente y bajo qué condiciones.
+                    </p>
+                    <ul class="text-sm text-slate-600 list-disc pl-5 space-y-2">
+                        <li>Tipo de licencia de la herramienta.</li>
+                        <li>Uso permitido en proyectos académicos o comerciales.</li>
+                        <li>Respeto a propiedad intelectual.</li>
+                        <li>Protección de datos de clientes o usuarios.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- LICENCIAS -->
+        <section id="licencias" class="mb-24 scroll-mt-20">
+            <div class="flex items-center gap-4 mb-8">
+                <span class="bg-blue-600 text-white font-bold px-3 py-1 rounded text-sm">06</span>
+                <h2 class="text-3xl font-bold">Tipos de Licencia</h2>
+            </div>
+
+            <p class="text-slate-600 mb-8">
+                Una licencia indica cómo puede usarse, modificarse o distribuirse una herramienta o software.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="p-6 bg-white border border-slate-200 rounded-xl">
+                    <h3 class="font-bold text-blue-600 mb-2">MIT</h3>
+                    <p class="text-sm text-slate-600">
+                        Permite usar, modificar y distribuir el software con pocas restricciones.
+                    </p>
+                </div>
+
+                <div class="p-6 bg-white border border-slate-200 rounded-xl">
+                    <h3 class="font-bold text-blue-600 mb-2">GPL</h3>
+                    <p class="text-sm text-slate-600">
+                        Permite modificar el software, pero exige mantener la misma licencia al distribuirlo.
+                    </p>
+                </div>
+
+                <div class="p-6 bg-white border border-slate-200 rounded-xl">
+                    <h3 class="font-bold text-blue-600 mb-2">Propietaria</h3>
+                    <p class="text-sm text-slate-600">
+                        El uso está limitado por el dueño del software y puede requerir pago.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MÉTRICAS -->
+        <section id="metricas" class="mb-24 scroll-mt-20">
+            <div class="flex items-center gap-4 mb-8">
+                <span class="bg-blue-600 text-white font-bold px-3 py-1 rounded text-sm">07</span>
+                <h2 class="text-3xl font-bold">Métricas para Justificar Mejoras</h2>
+            </div>
+
+            <p class="text-slate-600 mb-8">
+                Las métricas ayudan a demostrar que una mejora no es solo una opinión, sino una decisión técnica basada en evidencia.
+            </p>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+
+                <div class="p-6 bg-white border border-slate-200 rounded-xl text-center">
+                    <p class="text-2xl font-bold text-blue-600">MTBF</p>
+                    <p class="text-[10px] text-slate-400 uppercase tracking-widest font-bold">
+                        Tiempo entre fallos
+                    </p>
+                    <p class="text-xs text-slate-600 mt-2">
+                        Promedio de tiempo que el sistema funciona sin fallar.
+                    </p>
+                </div>
+
+                <div class="p-6 bg-white border border-slate-200 rounded-xl text-center">
+                    <p class="text-2xl font-bold text-blue-600">MTTR</p>
+                    <p class="text-[10px] text-slate-400 uppercase tracking-widest font-bold">
+                        Tiempo de reparación
+                    </p>
+                    <p class="text-xs text-slate-600 mt-2">
+                        Tiempo promedio que tarda el equipo en corregir un fallo.
+                    </p>
+                </div>
+
+                <div class="p-6 bg-white border border-slate-200 rounded-xl text-center">
+                    <p class="text-2xl font-bold text-blue-600">Lead Time</p>
+                    <p class="text-[10px] text-slate-400 uppercase tracking-widest font-bold">
+                        Entrega de valor
+                    </p>
+                    <p class="text-xs text-slate-600 mt-2">
+                        Tiempo desde que se solicita una funcionalidad hasta que se entrega.
+                    </p>
+                </div>
+
+                <div class="p-6 bg-white border border-slate-200 rounded-xl text-center">
+                    <p class="text-2xl font-bold text-blue-600">Defect Rate</p>
+                    <p class="text-[10px] text-slate-400 uppercase tracking-widest font-bold">
+                        Tasa de errores
+                    </p>
+                    <p class="text-xs text-slate-600 mt-2">
+                        Cantidad de errores detectados en el sistema.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="mt-10 bg-slate-50 border border-slate-200 rounded-xl p-6">
+                <h4 class="font-bold mb-4">Ejemplos prácticos</h4>
+
+                <ul class="text-sm text-slate-700 space-y-3">
+                    <li>
+                        <strong>MTBF:</strong> si el sistema fallaba cada 2 días y luego falla cada 15 días,
+                        la estabilidad mejoró.
+                    </li>
+
+                    <li>
+                        <strong>MTTR:</strong> si antes corregir un error tomaba 5 horas y ahora toma 1 hora,
+                        el equipo responde mejor.
+                    </li>
+
+                    <li>
+                        <strong>Lead Time:</strong> si una funcionalidad tardaba 7 días y ahora tarda 3,
+                        el proceso de entrega es más eficiente.
+                    </li>
+
+                    <li>
+                        <strong>Defect Rate:</strong> si de cada 10 funcionalidades 4 tenían errores y ahora solo 1,
+                        la calidad del software mejoró.
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- VIABILIDAD ECUADOR -->
+        <section id="viabilidad" class="mb-24 scroll-mt-20">
+            <div class="flex items-center gap-4 mb-8">
+                <span class="bg-blue-600 text-white font-bold px-3 py-1 rounded text-sm">08</span>
+                <h2 class="text-3xl font-bold">Viabilidad en el Contexto Ecuatoriano</h2>
+            </div>
+
+            <p class="text-slate-600 mb-8">
+                Una propuesta puede ser técnicamente buena, pero también debe ser realista para el contexto del equipo,
+                la institución o la empresa.
+            </p>
+
+            <div class="grid md:grid-cols-4 gap-4">
+                <div class="p-5 bg-white border border-slate-200 rounded-xl">
+                    <h3 class="font-bold text-blue-600 mb-2">Costo</h3>
+                    <p class="text-sm text-slate-600">¿Es gratuita, freemium o pagada?</p>
+                </div>
+
+                <div class="p-5 bg-white border border-slate-200 rounded-xl">
+                    <h3 class="font-bold text-blue-600 mb-2">Acceso</h3>
+                    <p class="text-sm text-slate-600">¿Funciona con internet básico?</p>
+                </div>
+
+                <div class="p-5 bg-white border border-slate-200 rounded-xl">
+                    <h3 class="font-bold text-blue-600 mb-2">Aprendizaje</h3>
+                    <p class="text-sm text-slate-600">¿El equipo puede aprenderla rápido?</p>
+                </div>
+
+                <div class="p-5 bg-white border border-slate-200 rounded-xl">
+                    <h3 class="font-bold text-blue-600 mb-2">Compatibilidad</h3>
+                    <p class="text-sm text-slate-600">¿Funciona con el proyecto actual?</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- INFORME -->
+        <section id="informe" class="mb-24 scroll-mt-20">
+            <div class="flex items-center gap-4 mb-8">
+                <span class="bg-blue-600 text-white font-bold px-3 py-1 rounded text-sm">09</span>
+                <h2 class="text-3xl font-bold">Estructura del Informe PAE 2</h2>
+            </div>
+
+            <div class="bg-slate-900 text-white rounded-2xl p-8">
+                <ol class="space-y-4 text-sm">
+                    <li><strong>1.</strong> Resumen ejecutivo en inglés y español</li>
+                    <li><strong>2.</strong> Contexto del proyecto analizado.</li>
+                    <li><strong>3.</strong> Brecha identificada desde el PAE 1.</li>
+                    <li><strong>4.</strong> Herramienta o práctica TI propuesta.</li>
+                    <li><strong>5.</strong> Seguridad: aplicar al menos dos principios CIA.</li>
+                    <li><strong>6.</strong> Aspectos éticos y legales.</li>
+                    <li><strong>7.</strong> Viabilidad en Ecuador.</li>
+                    <li><strong>8.</strong> Conclusión técnica.</li>
+                </ol>
+            </div>
+
+            <div class="mt-8 p-6 bg-emerald-50 border border-emerald-200 rounded-xl">
+                <h3 class="font-bold text-emerald-700 mb-3">Checklist antes de entregar</h3>
+                <ul class="text-sm text-slate-700 list-disc pl-5 space-y-2">
+                    <li>¿La mejora responde a una brecha real?</li>
+                    <li>¿Se explica claramente la herramienta o práctica?</li>
+                    <li>¿Se aplican al menos dos principios CIA?</li>
+                    <li>¿Se analiza privacidad, licencia y legalidad?</li>
+                    <li>¿Se justifica la viabilidad en Ecuador?</li>
+                    <li>¿El informe tiene máximo 5 páginas?</li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-slate-400 py-8">
+        <div class="max-w-6xl mx-auto px-6 text-sm">
+            <p>
+                Material didáctico para PAE 2 · Ingeniería en Software · Enfoque práctico, ético y contextual.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
